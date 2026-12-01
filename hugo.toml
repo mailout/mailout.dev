@@ -1,0 +1,5 @@
+baseURL = "https://mailout.dev/"
+languageCode = "en-us"
+title = "mailout"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "section", "page", "RSS", "sitemap"]
